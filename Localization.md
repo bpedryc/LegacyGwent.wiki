@@ -1,5 +1,13 @@
-## Localization
+## How does it work?
 
+<p>
+The localization system is designed so that even a user with no programming knowledge can easily add or modify available game translations. Those are located in <b>Cynthia.Unity.Card/Assets/Resources/Locales</b>. The <b>config.json</b> file is necessary for the system to work properly. Inside there are informations about available game locales - language display names and language locale file names. If you want to add a new language, you add an entry to the <b>config.json</b> file and then add a file with the new language locales in <b>Locales</b> folder. You do not need any additional code. (The same goes for the server)
+</p>
+<p>
+To see how a locale file is structured check out for example the <b>en.json</b> or <b>cn.json</b> files.
+</p>
+
+## Localization code
 <p>
 The code for game localization is mainly in <b>Cynthia.Unity.Card/Assets/Script/Localization</b>:</p>
 <p>
@@ -9,7 +17,7 @@ The code for game localization is mainly in <b>Cynthia.Unity.Card/Assets/Script/
 In a folder <b>SceneTranslating</b> there is code responsible for translating GameObjects set up in Unity Editor
 </p>
 
-## ResourceManagement
+## ResourceManagement code
 <p>
 The code responsible for resource/file management of the game locales is located in <b>Cynthia.Unity.Card/Assets/Script/ResourceManagement</b>
 </p>
