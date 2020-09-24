@@ -1,3 +1,4 @@
-Welcome to the LegacyGwent wiki!
+## DOCUMENTATION
+**Welcome to the LegacyGwent documentation!**
 
-1. [Localization Documentation](https://github.com/bpedryc/LegacyGwent/wiki/Localization)
+1. [**Localization**](https://github.com/bpedryc/LegacyGwent/wiki/Localization)
