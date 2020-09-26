@@ -24,6 +24,6 @@ The code responsible for resource/file management of the game locales is located
 <p>
 By default, locales are loaded by Unity's <a href="https://docs.unity3d.com/ScriptReference/Resources.html">Resources</a> from <b>Assets/Resources/Locales</b> folder, unless the server GwentMap is of a newer version then client's GwentMap* - then locales are downloaded from the server into <b>StreamingFile</b> folder and loaded into <b>TextLocalization</b> by its <b>ILocalizationResourceHandler</b>
 </p>
-<p>
+<p><i>
 *Actually the logic goes like this: If the GwentMap version on the server is different to the GwentMap version on the client and you don't have the files downloaded - download them; otherwise check if a new version was released from the last time you downloaded files - if yes, download them again
-</p>
+</i></p>
